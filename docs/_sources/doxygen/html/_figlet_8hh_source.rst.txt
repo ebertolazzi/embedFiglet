@@ -1,0 +1,14 @@
+.. meta::9f8cf26a10513818bb13d8fb1c2eeb263680d44432fd388a7376131f420026af29d367ffe8c9902c4d38291197c2f744e0448a1bb383d3e9b84d3ba4feb2d9ae
+
+:orphan:
+
+.. title:: embedFiglet: src/Figlet.hh Source File
+
+src/Figlet.hh Source File
+=========================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: _figlet_8hh_source.html

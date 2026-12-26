@@ -1,0 +1,14 @@
+.. meta::60b296e36217ce82158bb3688af0b5a7cee43670b240c77eb42851a14ff8c33cf04726c5bf1aff5923e3a4262f4f15eb4f917084b4abc7d41ac2c8828649f2c1
+
+:orphan:
+
+.. title:: embedFiglet: Figlet Namespace Reference
+
+Figlet Namespace Reference
+==========================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: namespace_figlet.html

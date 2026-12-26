@@ -1,0 +1,14 @@
+.. meta::2c161d2a768da918006ce62dec5acc04ab4649936cb8b569f0f5a6da82373ca15dd7d5d4735d91af63be13e3d17e92213e9d2aa683a1fc114e67f984771f2bb5
+
+:orphan:
+
+.. title:: embedFiglet: Figlet::Banner Class Reference
+
+Banner Class Reference
+======================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: class_figlet_1_1_banner.html

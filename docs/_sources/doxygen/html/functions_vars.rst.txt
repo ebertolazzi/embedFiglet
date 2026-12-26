@@ -1,0 +1,14 @@
+.. meta::6a2507045ecb5055ec0555aa4fa2c5588d320ebd6116fe07cf92b980fe4b6639ada167592264fb7e3b5dd4647ec61e399a3b8850642bc15a7337139084da605c
+
+:orphan:
+
+.. title:: embedFiglet: Class Members - Variables
+
+Class Members - Variables
+=========================
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: functions_vars.html

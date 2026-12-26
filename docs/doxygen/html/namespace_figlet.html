@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" data-theme="auto">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>embedFiglet: Figlet Namespace Reference &#8212; embedFiglet</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=4f922473" />
+    <link rel="stylesheet" type="text/css" href="../../_static/doxygen-dark.css?v=2d6fea69" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="../../_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=fc97db16"></script>
+    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'doxygen/html/namespace_figlet';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../../_static/figlet.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="auto">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class=" navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/figlet.png" class="logo__image only-light" alt="embedFiglet - home"/>
+    <img src="../../_static/figlet.png" class="logo__image only-dark pst-js-only" alt="embedFiglet - home"/>
+  
+  
+    <p class="title logo__title">embedFiglet</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class=" navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../usage.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_CPP.html">
+    C++ API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../matlab.html">
+    MATLAB
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../author.html">
+    Author
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../LICENSE.html">
+    License
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/embedFiglet" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/embedFiglet/releases" title="Releases" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box-open fa-lg" aria-hidden="true"></i><span class="visually-hidden">Releases</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../usage.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../index_CPP.html">
+    C++ API
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../matlab.html">
+    MATLAB
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../author.html">
+    Author
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../LICENSE.html">
+    License
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/embedFiglet" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ebertolazzi/embedFiglet/releases" title="Releases" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-box-open fa-lg" aria-hidden="true"></i><span class="visually-hidden">Releases</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">embedFiglet: Figlet Namespace Reference</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="figlet-namespace-reference">
+<h1>Figlet Namespace Reference<a class="headerlink" href="#figlet-namespace-reference" title="Link to this heading">#</a></h1>
+<div class="doxygen-content docutils container">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>embedFiglet: Figlet Namespace Reference</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">embedFiglet
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.18.0 -->
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": false,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#typedef-members">Typedefs</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">Figlet Namespace Reference</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Classes and fonts to print text as large ASCII-art banners.  
+<a href="#details">More...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:FontFiglet" id="r_FontFiglet"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_figlet_1_1_font_figlet.html">FontFiglet</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One character of a font, as generated by <span class="tt">scripts/FigletFontConvert.rb</span>.  <a href="struct_figlet_1_1_font_figlet.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Banner" id="r_Banner"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_figlet_1_1_banner.html">Banner</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A FIGlet font and the algorithm that lays out its letters.  <a href="class_figlet_1_1_banner.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:acdf4b7f6e49956d82b0b5329e42b4afe" id="r_acdf4b7f6e49956d82b0b5329e42b4afe"><td class="memItemLeft"><a id="acdf4b7f6e49956d82b0b5329e42b4afe" name="acdf4b7f6e49956d82b0b5329e42b4afe"></a>
+typedef std::basic_ostream&lt; char &gt;&#160;</td><td class="memItemRight"><b>ostream_type</b></td></tr>
+<tr class="memdesc:acdf4b7f6e49956d82b0b5329e42b4afe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Output stream type accepted by <a class="el" href="class_figlet_1_1_banner.html#ae91d25c0985cb7a1b91e17f9695bf64c" title="Print message in large letters on s.">Banner::print()</a> and <a class="el" href="class_figlet_1_1_banner.html#a4e17a53faf3b308b737246cc4046c8cf" title="Print message in large letters on s, inside a frame.">Banner::printFramed()</a>. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:ab4adc580ab6f96cf7677b11f8659a434" id="r_ab4adc580ab6f96cf7677b11f8659a434"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434">PrintMode</a> { <a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434a0418c523a04c839e4a473fd97807ca2c">FIGLET_SMUSHED</a> =0
+, <a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434a1b3ed0d3129670240191501779fbce66">FIGLET_PACKED</a>
+, <a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434a1d185f347386bd5f62d32feea4ccb60b">FIGLET_FULLWIDTH</a>
+, <a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434af0327f5177a153323f4db6756df3e0a6">FIGLET_MONOSPACED</a>
+ }</td></tr>
+<tr class="memdesc:ab4adc580ab6f96cf7677b11f8659a434"><td class="mdescLeft">&#160;</td><td class="mdescRight">How the letters of a banner are laid out, see <a class="el" href="index.html#printmode" title="Print modes">Print modes</a>.  <a href="#ab4adc580ab6f96cf7677b11f8659a434">More...</a><br /></td></tr>
+<tr class="memitem:a0dcc5a5a26cc170e1419223d493670de" id="r_a0dcc5a5a26cc170e1419223d493670de"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a0dcc5a5a26cc170e1419223d493670de">FrameMode</a> { <a class="el" href="#a0dcc5a5a26cc170e1419223d493670deaaf076a1588b7e88336f6c8346ab177fe">FIGLET_SINGLE</a> =0
+, <a class="el" href="#a0dcc5a5a26cc170e1419223d493670dea27875881cce984178b0a16efc4658ba6">FIGLET_DOUBLE</a>
+ }</td></tr>
+<tr class="memdesc:a0dcc5a5a26cc170e1419223d493670de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frame drawn around a banner by <a class="el" href="class_figlet_1_1_banner.html#a4e17a53faf3b308b737246cc4046c8cf" title="Print message in large letters on s, inside a frame.">Banner::printFramed()</a>, see <a class="el" href="index.html#framemode" title="Frames">Frames</a>.  <a href="#a0dcc5a5a26cc170e1419223d493670de">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ab2466c5bc9feb54b6247e42407f44f5f" id="r_ab2466c5bc9feb54b6247e42407f44f5f"><td class="memItemLeft"><a id="ab2466c5bc9feb54b6247e42407f44f5f" name="ab2466c5bc9feb54b6247e42407f44f5f"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>big</b></td></tr>
+<tr class="memdesc:ab2466c5bc9feb54b6247e42407f44f5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#ab2466c5bc9feb54b6247e42407f44f5f" title="instance Banner class using figlet font big">big</a></span> <br /></td></tr>
+<tr class="memitem:a64e56118b1058f3367bea818bb92c3b2" id="r_a64e56118b1058f3367bea818bb92c3b2"><td class="memItemLeft"><a id="a64e56118b1058f3367bea818bb92c3b2" name="a64e56118b1058f3367bea818bb92c3b2"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>banner</b></td></tr>
+<tr class="memdesc:a64e56118b1058f3367bea818bb92c3b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#a64e56118b1058f3367bea818bb92c3b2" title="instance Banner class using figlet font banner">banner</a></span> <br /></td></tr>
+<tr class="memitem:a28315c097b11316ce9fa439ca9a4e4a5" id="r_a28315c097b11316ce9fa439ca9a4e4a5"><td class="memItemLeft"><a id="a28315c097b11316ce9fa439ca9a4e4a5" name="a28315c097b11316ce9fa439ca9a4e4a5"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>doom</b></td></tr>
+<tr class="memdesc:a28315c097b11316ce9fa439ca9a4e4a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#a28315c097b11316ce9fa439ca9a4e4a5" title="instance Banner class using figlet font doom">doom</a></span> <br /></td></tr>
+<tr class="memitem:afa2754c7dd0eb7bba4078bfc5aff62c9" id="r_afa2754c7dd0eb7bba4078bfc5aff62c9"><td class="memItemLeft"><a id="afa2754c7dd0eb7bba4078bfc5aff62c9" name="afa2754c7dd0eb7bba4078bfc5aff62c9"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>larry3d</b></td></tr>
+<tr class="memdesc:afa2754c7dd0eb7bba4078bfc5aff62c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#afa2754c7dd0eb7bba4078bfc5aff62c9" title="instance Banner class using figlet font larry3d">larry3d</a></span> <br /></td></tr>
+<tr class="memitem:a26747a3f4e74a7f99c2a9a2b37f61735" id="r_a26747a3f4e74a7f99c2a9a2b37f61735"><td class="memItemLeft"><a id="a26747a3f4e74a7f99c2a9a2b37f61735" name="a26747a3f4e74a7f99c2a9a2b37f61735"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>mini</b></td></tr>
+<tr class="memdesc:a26747a3f4e74a7f99c2a9a2b37f61735"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#a26747a3f4e74a7f99c2a9a2b37f61735" title="instance Banner class using figlet font mini">mini</a></span> <br /></td></tr>
+<tr class="memitem:ae09652310500e8dc707f5240e855a4d7" id="r_ae09652310500e8dc707f5240e855a4d7"><td class="memItemLeft"><a id="ae09652310500e8dc707f5240e855a4d7" name="ae09652310500e8dc707f5240e855a4d7"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>script</b></td></tr>
+<tr class="memdesc:ae09652310500e8dc707f5240e855a4d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#ae09652310500e8dc707f5240e855a4d7" title="instance Banner class using figlet font script">script</a></span> <br /></td></tr>
+<tr class="memitem:a202c6fe94cfa82316e5b01d28fd88788" id="r_a202c6fe94cfa82316e5b01d28fd88788"><td class="memItemLeft"><a id="a202c6fe94cfa82316e5b01d28fd88788" name="a202c6fe94cfa82316e5b01d28fd88788"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>small</b></td></tr>
+<tr class="memdesc:a202c6fe94cfa82316e5b01d28fd88788"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#a202c6fe94cfa82316e5b01d28fd88788" title="instance Banner class using figlet font small">small</a></span> <br /></td></tr>
+<tr class="memitem:a6de316f54ef1ee51e56d60ad963b873d" id="r_a6de316f54ef1ee51e56d60ad963b873d"><td class="memItemLeft"><a id="a6de316f54ef1ee51e56d60ad963b873d" name="a6de316f54ef1ee51e56d60ad963b873d"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>standard</b></td></tr>
+<tr class="memdesc:a6de316f54ef1ee51e56d60ad963b873d"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#a6de316f54ef1ee51e56d60ad963b873d" title="instance Banner class using figlet font standard">standard</a></span> <br /></td></tr>
+<tr class="memitem:aa4170bdb737fd623934d8ba7ed3b4f73" id="r_aa4170bdb737fd623934d8ba7ed3b4f73"><td class="memItemLeft"><a id="aa4170bdb737fd623934d8ba7ed3b4f73" name="aa4170bdb737fd623934d8ba7ed3b4f73"></a>
+<a class="el" href="class_figlet_1_1_banner.html">Banner</a>&#160;</td><td class="memItemRight"><b>straight</b></td></tr>
+<tr class="memdesc:aa4170bdb737fd623934d8ba7ed3b4f73"><td class="mdescLeft">&#160;</td><td class="mdescRight">instance <span class="tt"><a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a></span> class using figlet font <span class="tt"><a class="el" href="#aa4170bdb737fd623934d8ba7ed3b4f73" title="instance Banner class using figlet font straight">straight</a></span> <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Classes and fonts to print text as large ASCII-art banners. </p>
+<p>Each built-in font is a global <a class="el" href="class_figlet_1_1_banner.html" title="A FIGlet font and the algorithm that lays out its letters.">Banner</a> object (<a class="el" href="#a6de316f54ef1ee51e56d60ad963b873d" title="instance Banner class using figlet font standard">Figlet::standard</a>, <a class="el" href="#ab2466c5bc9feb54b6247e42407f44f5f" title="instance Banner class using figlet font big">Figlet::big</a>, ...); see the <a class="el" href="index.html#mainpage" title="embedFiglet tutorial">tutorial</a>. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="a0dcc5a5a26cc170e1419223d493670de" name="a0dcc5a5a26cc170e1419223d493670de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dcc5a5a26cc170e1419223d493670de">&#9670;&#160;</a></span>FrameMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a0dcc5a5a26cc170e1419223d493670de">Figlet::FrameMode</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Frame drawn around a banner by <a class="el" href="class_figlet_1_1_banner.html#a4e17a53faf3b308b737246cc4046c8cf" title="Print message in large letters on s, inside a frame.">Banner::printFramed()</a>, see <a class="el" href="index.html#framemode" title="Frames">Frames</a>. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0dcc5a5a26cc170e1419223d493670deaaf076a1588b7e88336f6c8346ab177fe" name="a0dcc5a5a26cc170e1419223d493670deaaf076a1588b7e88336f6c8346ab177fe"></a>FIGLET_SINGLE&#160;</td><td class="fielddoc"><p>frame made of <span class="tt">+</span>, <span class="tt">-</span> and <span class="tt">|</span> </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0dcc5a5a26cc170e1419223d493670dea27875881cce984178b0a16efc4658ba6" name="a0dcc5a5a26cc170e1419223d493670dea27875881cce984178b0a16efc4658ba6"></a>FIGLET_DOUBLE&#160;</td><td class="fielddoc"><p>frame made of <span class="tt">@</span>, <span class="tt">=</span> and <span class="tt">#</span> </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ab4adc580ab6f96cf7677b11f8659a434" name="ab4adc580ab6f96cf7677b11f8659a434"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4adc580ab6f96cf7677b11f8659a434">&#9670;&#160;</a></span>PrintMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ab4adc580ab6f96cf7677b11f8659a434">Figlet::PrintMode</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>How the letters of a banner are laid out, see <a class="el" href="index.html#printmode" title="Print modes">Print modes</a>. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab4adc580ab6f96cf7677b11f8659a434a0418c523a04c839e4a473fd97807ca2c" name="ab4adc580ab6f96cf7677b11f8659a434a0418c523a04c839e4a473fd97807ca2c"></a>FIGLET_SMUSHED&#160;</td><td class="fielddoc"><p>standard FIGlet layout: adjacent letters overlap (default) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab4adc580ab6f96cf7677b11f8659a434a1b3ed0d3129670240191501779fbce66" name="ab4adc580ab6f96cf7677b11f8659a434a1b3ed0d3129670240191501779fbce66"></a>FIGLET_PACKED&#160;</td><td class="fielddoc"><p>letters moved left until they touch, without overlapping </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab4adc580ab6f96cf7677b11f8659a434a1d185f347386bd5f62d32feea4ccb60b" name="ab4adc580ab6f96cf7677b11f8659a434a1d185f347386bd5f62d32feea4ccb60b"></a>FIGLET_FULLWIDTH&#160;</td><td class="fielddoc"><p>every letter takes the width defined in the font </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab4adc580ab6f96cf7677b11f8659a434af0327f5177a153323f4db6756df3e0a6" name="ab4adc580ab6f96cf7677b11f8659a434af0327f5177a153323f4db6756df3e0a6"></a>FIGLET_MONOSPACED&#160;</td><td class="fielddoc"><p>every letter takes the same width (that of <span class="tt">M</span>) </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
+</div>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

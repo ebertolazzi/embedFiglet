@@ -1,0 +1,39 @@
+@INCLUDE = Doxyfile
+
+PROJECT_NAME           = "embedFiglet"
+# Only the public header is documented: the Figlet_Font_*.cc files are the
+# generated font tables, Figlet.cc the implementation.
+INPUT                  = ../src/Figlet.hh tutorial.md
+FILE_PATTERNS          = *.hh
+RECURSIVE              = NO
+
+USE_MDFILE_AS_MAINPAGE = tutorial.md
+EXTRACT_PRIVATE        = NO
+SEARCHENGINE           = NO   # sphinx has its own search
+SOURCE_BROWSER         = NO
+INLINE_SOURCES         = NO
+REFERENCES_LINK_SOURCE = NO
+# doxygen 1.18 crashes randomly (bus error) with parallel threads
+NUM_PROC_THREADS       = 1
+OUTPUT_DIRECTORY       = doxygen
+GENERATE_TAGFILE       = doxygen/html/tagfile.xml
+
+PREDEFINED             = DOXYGEN_SHOULD_SKIP_THIS
+
+# doxysphinx refuses to run unless these two are set (do not comment them out)
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+
+HTML_EXTRA_STYLESHEET  = doxygen-awesome.css
+# AUTO_LIGHT keeps the colors in CSS variables; the dark palette is bound
+# to the Sphinx theme switch in _static/doxygen-dark.css
+HTML_COLORSTYLE        = AUTO_LIGHT
+HTML_OUTPUT            = html
+
+WARN_LOGFILE           = doxygen_warnings.log
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_INCOMPLETE_DOC = YES
+WARN_NO_PARAMDOC       = YES
+WARN_IF_UNDOC_ENUM_VAL = YES
+
+GENERATE_LATEX         = NO

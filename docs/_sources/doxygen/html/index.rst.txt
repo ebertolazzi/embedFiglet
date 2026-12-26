@@ -1,0 +1,23 @@
+.. meta::8f127f25448b7e305162ca4be7710e6c1e3bdc86cfae3a5311d68a4bee7da871d3f894b49e485cc1bd4a81cebf836957639c118043cb9f5c28285e84073bc5ab
+
+:orphan:
+
+.. title:: embedFiglet: embedFiglet tutorial
+
+embedFiglet
+===========
+
+.. toctree::
+   :caption: Main Page
+   :maxdepth: 2
+   :hidden:
+
+   Namespaces <namespaces_namespaces>
+   Classes <annotated_classes>
+   Files <files>
+
+.. container:: doxygen-content
+
+   
+   .. raw:: html
+     :file: index.html
